@@ -1,0 +1,394 @@
+{
+  "d_list": [
+    {
+      "gauging_station_name": "Nagalagam Street",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 0.45720000000000005,
+      "current_water_level": 0.54864,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Hanwella",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.6,
+      "current_water_level": 1.61,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Glencourse",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 10.09,
+      "current_water_level": 10.47,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Kithulgala",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.89,
+      "current_water_level": 1.88,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Holombuwa",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.66,
+      "current_water_level": 1.45,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Deraniyagala",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.42,
+      "current_water_level": 1.25,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Norwood",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.01,
+      "current_water_level": 0.99,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Putupaula",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 0.78,
+      "current_water_level": 0.76,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Ellagawa",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 5.45,
+      "current_water_level": 5.55,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Rathnapura",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 2.45,
+      "current_water_level": 2.5,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Magura",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 2.08,
+      "current_water_level": 2.12,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Kalawellawa",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 3.34,
+      "current_water_level": 3.31,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Baddegama",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 2.28,
+      "current_water_level": 2.38,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Thawalama",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 2.46,
+      "current_water_level": 2.58,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Thalgahagoda",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.46,
+      "current_water_level": 1.49,
+      "remarks": "Alert",
+      "rising_or_falling": "Rising",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Panadugama",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 5.79,
+      "current_water_level": 5.9,
+      "remarks": "Alert",
+      "rising_or_falling": "Rising",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Pitabeddara",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 3.55,
+      "current_water_level": 3.58,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Urawa",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 2.9,
+      "current_water_level": 2.75,
+      "remarks": "Alert",
+      "rising_or_falling": "Falling",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Moraketiya",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.8,
+      "current_water_level": 1.81,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Thanamalwila",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.1,
+      "current_water_level": 1.11,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Wellawaya",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.12,
+      "current_water_level": 1.12,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Kuda Oya",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.57,
+      "current_water_level": 1.58,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Katharagama",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": -0.01,
+      "current_water_level": -0.02,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Nakkala",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.55,
+      "current_water_level": 1.67,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Siyambalanduwa",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 2.28,
+      "current_water_level": 2.72,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Padiyathalawa",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 3.0,
+      "current_water_level": 2.85,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Manampitiya",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 4.21,
+      "current_water_level": 4.24,
+      "remarks": "Alert",
+      "rising_or_falling": "Rising",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Weraganthota",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 0.0,
+      "current_water_level": 0.0,
+      "remarks": "",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Peradeniya",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 4.2,
+      "current_water_level": 3.98,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Nawalapitiya",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.7,
+      "current_water_level": 1.65,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Thaldena",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.45,
+      "current_water_level": 1.5,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Horowpothana",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 5.9,
+      "current_water_level": 5.94,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Yaka Wewa",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 0.78,
+      "current_water_level": 0.78,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Thanthirimale",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 0.0,
+      "current_water_level": 0.0,
+      "remarks": "",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Galgamuwa",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 0.0,
+      "current_water_level": 0.0,
+      "remarks": "",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Moragaswewa",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 4.16,
+      "current_water_level": 4.19,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Badalgama",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 3.04,
+      "current_water_level": 3.04,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Giriulla",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.89,
+      "current_water_level": 1.94,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    },
+    {
+      "gauging_station_name": "Dunamale",
+      "time_str": "2026-12-06 21:30:00",
+      "time_ut": 1796572800.0,
+      "previous_water_level": 1.98,
+      "current_water_level": 2.0,
+      "remarks": "Normal",
+      "rising_or_falling": "",
+      "rainfall_mm": 0.0
+    }
+  ]
+}
